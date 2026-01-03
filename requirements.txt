@@ -1,0 +1,19 @@
+# YOLOv8 Training
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Data Processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+scipy>=1.11.0
+
+# ROS 2 Dependencies (install via apt)
+# rclpy (sudo apt install ros-jazzy-rclpy)
+# px4_msgs (build from source in ROS 2 workspace)
+# sensor_msgs (sudo apt install ros-jazzy-sensor-msgs)
+# cv_bridge (sudo apt install ros-jazzy-cv-bridge)
+
+# Visualization (Optional)
+matplotlib>=3.7.0
+tensorboard>=2.13.0

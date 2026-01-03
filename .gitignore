@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+
+# ROS 2
+build/
+install/
+log/
+
+# Original collected data (local only)
+dataset/
+dataset_roboflow/
+
+# Training temporary files
+runs/
+wandb/
+*.weights
+*.cache
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# System
+*.log
+.claude/

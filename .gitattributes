@@ -1,0 +1,7 @@
+# Git LFS tracking
+# Textures (48MB)
+data/textures/*.jpg filter=lfs diff=lfs merge=lfs -text
+# Dataset images (38MB)
+data/dataset_improved/**/images/*.jpg filter=lfs diff=lfs merge=lfs -text
+# Trained models
+models/*.pt filter=lfs diff=lfs merge=lfs -text
